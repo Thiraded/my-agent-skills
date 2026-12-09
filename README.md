@@ -41,14 +41,18 @@ Without any argument the installer prints examples and installs nothing. By defa
 | Category | Skill | What it does |
 |---|---|---|
 | `00-meta-workflow` | `claude-mod-workflow` | How Claude Code mods (function-hook plugins) are built, loaded and fixed |
+| `00-meta-workflow` | `task-save-merge` | Safely merge a branch into `main` via a staging branch with conflict resolution and verification |
 | `03-research-refs` | `gemini-research` | Gather references and docs through Gemini in the browser |
 | `03-research-refs` | `ref-board` | Hunt visual references (Pinterest, YouTube) and lay them out as a categorized board |
 | `04-media-audio` | `music` | Generate music with the ElevenLabs Music API |
 | `04-media-audio` | `sound-effects` | Generate sound effects with ElevenLabs |
 | `04-media-audio` | `voice-isolator` | Remove background noise and isolate speech with ElevenLabs |
+| `05-tools-platform` | `maxplus` | Inspect MaxPlus AI API keys, credit balance, usage history, models, and `reasoning_effort` |
 | `05-tools-platform` | `microsoft-foundry` | Deploy, evaluate and manage Foundry agents with azd |
+| `06-setup` | `install-task-docs` | Install documentation architecture and GitHub Issues task management system into a repo |
 | `06-setup` | `setup-project` | Install chosen skills into a project and scaffold a small task-card workflow |
 | `06-setup` | `setup-auto-clear` | Explain and set up automatic handoff + `/clear` for Claude Code |
+| `07-engineering` | `web-security-optimize` | Enforce server-authoritative security and bandwidth/database/request optimization for web apps |
 
 ## Setup skills: how to use
 
@@ -83,7 +87,7 @@ This repo does not ship the author's private mod; the skill documents the mechan
 
 ## Licenses
 
-- Own skills (`claude-mod-workflow`, `gemini-research`, `ref-board`, `setup-project`, `setup-auto-clear`, installers): MIT, see `LICENSE`.
+- Own skills (`claude-mod-workflow`, `gemini-research`, `ref-board`, `setup-project`, `setup-auto-clear`, `install-task-docs`, `task-save-merge`, `maxplus`, `web-security-optimize`, installers): MIT, see `LICENSE`.
 - `music`, `sound-effects`, `voice-isolator`, `microsoft-foundry`: their frontmatter declares `license: MIT`; they keep their original text and authorship.
 - Other skills the author uses locally (Unity, Matt Pocock-style engineering skills, research helpers and others) are **not** included because their license could not be verified. Get them from their original sources.
 
@@ -98,11 +102,17 @@ These belong to their original authors. This repo only stores the link; the inst
 
 | Skill | Source |
 |---|---|
+| `api-security-review` | [OWASP/secure-agent-playbook](https://github.com/OWASP/secure-agent-playbook/tree/HEAD/plugins/code-security-skills/skills/api-security-review) |
 | `ask-matt` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/ask-matt) |
+| `aws-iam` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws/tree/HEAD/skills/core-skills/aws-iam) |
+| `aws-security` | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws/tree/HEAD/skills/core-skills/aws-security) |
+| `aws-well-architected-framework-review` | [aws-samples/sample-well-architected-skills-and-steering](https://github.com/aws-samples/sample-well-architected-skills-and-steering/tree/HEAD/skills/aws-well-architected-framework-review) |
 | `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/code-review) |
 | `codebase-design` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/codebase-design) |
 | `diagnosing-bugs` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/diagnosing-bugs) |
+| `differential-review` | [trailofbits/skills](https://github.com/trailofbits/skills/tree/HEAD/plugins/differential-review/skills/differential-review) |
 | `domain-modeling` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/domain-modeling) |
+| `entry-point-analyzer` | [trailofbits/skills](https://github.com/trailofbits/skills/tree/HEAD/plugins/entry-point-analyzer/skills/entry-point-analyzer) |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/HEAD/skills/find-skills) |
 | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/grill-me) |
 | `grill-with-docs` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/grill-with-docs) |
@@ -110,10 +120,16 @@ These belong to their original authors. This repo only stores the link; the inst
 | `implement` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/implement) |
 | `improve-codebase-architecture` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/improve-codebase-architecture) |
 | `loop-me` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/in-progress/loop-me) |
+| `mcp-server-review` | [OWASP/secure-agent-playbook](https://github.com/OWASP/secure-agent-playbook/tree/HEAD/plugins/ai-security-skills/skills/mcp-server-review) |
 | `prototype` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/prototype) |
 | `research` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/research) |
 | `resolving-merge-conflicts` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/resolving-merge-conflicts) |
+| `sca-audit` | [OWASP/secure-agent-playbook](https://github.com/OWASP/secure-agent-playbook/tree/HEAD/plugins/code-security-skills/skills/sca-audit) |
+| `secrets-scan` | [OWASP/secure-agent-playbook](https://github.com/OWASP/secure-agent-playbook/tree/HEAD/plugins/code-security-skills/skills/secrets-scan) |
+| `security-audit` | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/HEAD/skills/security-audit) |
+| `semgrep` | [semgrep/skills](https://github.com/semgrep/skills/tree/HEAD/skills/semgrep) |
 | `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator) |
+| `supply-chain-risk-auditor` | [trailofbits/skills](https://github.com/trailofbits/skills/tree/HEAD/plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor) |
 | `tdd` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/engineering/tdd) |
 | `teach` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/teach) |
 | `to-questionnaire` | [mattpocock/skills](https://github.com/mattpocock/skills/tree/HEAD/skills/productivity/to-questionnaire) |
